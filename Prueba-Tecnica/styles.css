@@ -20,3 +20,11 @@
     --radius-pill: 999px;
     --radius-card: 24px;
 }
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-primary);
+    margin: 0;
+    padding: 0;
+}
