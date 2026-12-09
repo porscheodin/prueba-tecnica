@@ -143,38 +143,53 @@
         <!-- TESTIMONIOS -->
         <section id="testimonials" class="max-w-6xl mx-auto px-6 py-24">
 
-            <span class="text-[#D6F98A]">Testimonials</span>
+            <!-- TITULO Y FLECHAS -->
+            <div class="flex justify-between items-center mb-10">
 
-            <h2 class="text-3xl md:text-4xl font-bold mt-3 mb-10">
-                What Our Client Said About Us
-            </h2>
+                <div>
+                    <span class="text-[#D6F98A] text-sm">Testimonials</span>
+                    <h2 class="text-3xl font-bold mt-2">
+                        What Our Client Said About Us
+                    </h2>
+                </div>
 
-            <div class="grid md:grid-cols-3 gap-6">
+                <div class="flex gap-3">
+                    <a href="#card1" class="bg-[#1C2333] rounded-full p-4">←</a>
+                    <a href="#card3" class="bg-[#D6F98A] text-black rounded-full p-4">→</a>
+                </div>
 
-                <article class="bg-[#D6F98A] text-black p-6 rounded-2xl">
-                    <h3 class="font-bold text-lg">Amelia Joseph</h3>
+            </div>
+
+            <!-- CARRUSEL -->
+            <div class="flex gap-5 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-4">
+
+                <!-- TARJETA 1 -->
+                <article id="card1" class="min-w-[280px] md:min-w-[320px] bg-[#D6F98A] text-black p-6 rounded-2xl snap-start">
+                    <h3 class="font-bold">Amelia Joseph</h3>
                     <p class="text-sm">Chief Manager</p>
 
-                    <blockquote class="mt-6 text-sm leading-6">
-                        My vision came alive effortlessly.
+                    <blockquote class="text-sm mt-6 leading-6">
+                        My vision came alive effortlessly. Their blend of casual and professional approach made the process a breeze.
                     </blockquote>
                 </article>
 
-                <article class="bg-[#1C2333] p-6 rounded-2xl">
-                    <h3 class="font-bold text-lg">Jacob Joshua</h3>
+                <!-- TARJETA 2 -->
+                <article id="card2" class="min-w-[280px] md:min-w-[320px] bg-[#1C2333] p-6 rounded-2xl snap-start">
+                    <h3 class="font-bold">Jacob Joshua</h3>
                     <p class="text-gray-400 text-sm">Chief Manager</p>
 
-                    <blockquote class="mt-6 text-gray-300 text-sm leading-6">
-                        I found the digital experience I needed.
+                    <blockquote class="text-gray-300 text-sm mt-6 leading-6">
+                        I found the digital experience I needed. Their creative solutions exceeded expectations.
                     </blockquote>
                 </article>
 
-                <article class="bg-[#1C2333] p-6 rounded-2xl">
-                    <h3 class="font-bold text-lg">Jacob James</h3>
+                <!-- TARJETA 3 -->
+                <article id="card3" class="min-w-[280px] md:min-w-[320px] bg-[#1C2333] p-6 rounded-2xl snap-start">
+                    <h3 class="font-bold">Jacob James</h3>
                     <p class="text-gray-400 text-sm">Chief Manager</p>
 
-                    <blockquote class="mt-6 text-gray-300 text-sm leading-6">
-                        Their services helped our business grow.
+                    <blockquote class="text-gray-300 text-sm mt-6 leading-6">
+                        Their services helped our business grow and achieve better results.
                     </blockquote>
                 </article>
 
@@ -186,7 +201,6 @@
 
     <!-- PIE DE PÁGINA -->
     <footer class="bg-[#1C2333] px-8 py-8">
-
         <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-5">
 
             <p class="text-gray-400 text-sm">
@@ -199,7 +213,6 @@
             </nav>
 
         </div>
-
     </footer>
 
 </body>

@@ -36,3 +36,11 @@ body {
     margin: 0;
     padding: 0;
 }
+/* Ocultar scrollbar del carrusel */
+section .overflow-x-auto {
+    scrollbar-width: none;
+}
+
+section .overflow-x-auto::-webkit-scrollbar {
+    display: none;
+}
