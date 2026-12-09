@@ -1,13 +1,171 @@
 <!DOCTYPE html>
-<html lang="es">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<html lang="en">
 
-        <title>Document</title>
-    </head>
-    <body>
-        
-    </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Software Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO Y NAVEGACIÓN -->
+    <header>
+        <nav>
+            <a href="#home" class="logo">Software</a>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Service</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- PORTADA PRINCIPAL -->
+        <section id="home">
+            <h1>Smarter Solutions To Grow Your Business Online</h1>
+
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            </p>
+
+            <form>
+                <input type="email" placeholder="example@gmail.com">
+                <button type="submit">Signup</button>
+            </form>
+        </section>
+
+        <!-- SOBRE NOSOTROS -->
+        <section id="about">
+
+            <article>
+                <h2>The Best Place To Audit Your Software</h2>
+
+                <p>
+                    We combine human reviews with automated tools to identify errors, vulnerabilities, and technical debt. We provide you with a clear report, including priorities and concrete steps for remediation.
+                </p>
+
+                <a href="#services">Learn more →</a>
+            </article>
+
+            <figure>
+                <img src="images/software.jpg" alt="Person working with software">
+            </figure>
+
+        </section>
+
+        <!-- SERVICIOS -->
+        <section id="services">
+
+            <article>
+                <h2>We Support Our Partner All Over The World</h2>
+                <p>Startups, agencies, and IT departments rely on us to keep their software healthy as they grow.</p>
+            </article>
+
+            <div class="service-list">
+                <article>
+                    <h3>Publishing</h3>
+                    <p>Plan, distribute and publish your content.</p>
+                </article>
+
+                <article>
+                    <h3>Analytics</h3>
+                    <p>Analyze your performance and create reports.</p>
+                </article>
+
+                <article>
+                    <h3>Engagement</h3>
+                    <p>Quickly navigate and engage with your audience.</p>
+                </article>
+            </div>
+
+        </section>
+
+        <!-- PREGUNTAS FRECUENTES -->
+        <section id="faq">
+
+            <div class="questions">
+                <details>
+                    <summary>How do I sign up for the project?</summary>
+                    <p>Contact our team to get started.</p>
+                </details>
+
+                <details>
+                    <summary>What should I prepare before starting?</summary>
+                    <p>Prepare your project information.</p>
+                </details>
+
+                <details>
+                    <summary>Does my company need help?</summary>
+                    <p>We can help your company grow.</p>
+                </details>
+            </div>
+
+            <article>
+                <h2>How We Can Help You?</h2>
+                <p>Follow our newsletter.</p>
+
+                <form>
+                    <input type="email" placeholder="example@gmail.com">
+                    <button type="submit">Signup</button>
+                </form>
+            </article>
+
+        </section>
+
+        <!-- TESTIMONIOS -->
+        <section id="testimonials">
+
+            <h2>What Our Client Said About Us</h2>
+
+            <div class="testimonial-list">
+
+                <article>
+                    <h3>Amelia Ortiz</h3>
+                    <p>General Manager</p>
+                    <blockquote>
+                        In one week, they uncovered problems that had gone unnoticed for months. The report was crystal clear.
+                    </blockquote>
+                </article>
+
+                <article>
+                    <h3>Jacob Joshua</h3>
+                    <p>Chief Manager</p>
+                    <blockquote>
+                        Your review helped us launch the new version without any incidents.
+                        We now conduct audits every quarter.
+                    </blockquote>
+                </article>
+
+                <article>
+                    <h3>Mariana Quintero</h3>
+                    <p>Product Lead</p>
+                    <blockquote>
+                        Finally, a technical report that the entire team understands. The priorities were clear from day one.
+                    </blockquote>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>© 2023 Website.com - All Rights Reserved</p>
+
+        <nav aria-label="Footer navigation">
+            <a href="#">Terms of use</a>
+            <a href="#">Privacy policy</a>
+        </nav>
+    </footer>
+
+</body>
 </html>
