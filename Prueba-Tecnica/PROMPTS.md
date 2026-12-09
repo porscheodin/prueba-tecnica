@@ -1,0 +1,1 @@
+Aquí tienes todas las variables listas para copiar y pegar en tu :root:
